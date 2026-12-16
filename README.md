@@ -1,5 +1,5 @@
 ## Hi! My name is Ethan Bracero-Komrosky. 
-### I'm an HSF Scholar, and a Statistics and Data Science at UCLA. 
+### I'm a Statistics and Data Science at UCLA, and a proud HSF Scholar. 
 
 I enjoy data cleaning, feature engineering, and predictive modeling across sports, finance, healthcare, and law.
 
